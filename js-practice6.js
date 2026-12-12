@@ -10,9 +10,9 @@ const annualRents = [1800000, 2500000, 3200000, 1500000, 4000000, 3600000];
 console.log("First Property Rent:", annualRents[0]);
 console.log("Fourth Property Rent:", annualRents[3]);
 console.log("Third Property Area:", propertyAreas[2]);
-console.log("Number of Annual  Rents (Before):", annualRents.length);
+console.log("Number of Annual Rents (Before):", annualRents.length);
 console.log("Last Property Area:", propertyAreas[propertyAreas.length - 1]);
-console.log("Sixth Annual Rent  list:", annualRents[5]);
+console.log("Sixth Annual Rent list:", annualRents[5]);
 console.log("Seventh rent before push:", annualRents[6]);  //undefined
 
 annualRents.push(2200000);
@@ -36,10 +36,9 @@ console.log("Seventh property area:", propertyAreas[6]);   //undefined
 const visitorBudget = 3000000;
 const position = 5;
 //position 1: annualRents[1] = 2500000, limit 3500000, so within budget
-//position 2: annualRents[2] = 3200000, limit 3500000, so Slightly aboventhe budget
-//position 4: annualRents[4] = 4000000, limit 3500000,  so Too expensive
+//position 2: annualRents[2] = 3200000, limit 3500000, so Slightly above the budget
+//position 4: annualRents[4] = 4000000, limit 3500000, so Too expensive
 //position 5: annualRents[5] = 3600000, limit 3500000, so Too expensive
-//annualRents[position] = 4000000 is too expensive
 if (annualRents[position] <= visitorBudget) {    
     console.log(`${propertyAreas[position]} is within the budget`);  
 } else if (annualRents[position] <= visitorBudget + 500000) {    
